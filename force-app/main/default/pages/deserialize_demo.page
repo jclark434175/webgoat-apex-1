@@ -1,0 +1,8 @@
+
+<apex:page title="Deserialization Lesson">
+    <h1>Insecure Deserialization</h1>
+    <p>Call <code>Lesson_Deserialization.runDeser</code> with a JSON payload like:</p>
+    <pre>
+    {"sobject":"Contact","field":"Name","id":"003..."} 
+    </pre>
+</apex:page>

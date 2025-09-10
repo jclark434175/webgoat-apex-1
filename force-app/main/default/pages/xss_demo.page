@@ -1,0 +1,16 @@
+
+<apex:page controller="Lesson_XSSController" title="XSS Lesson" showHeader="false" sidebar="false">
+    <apex:form>
+        <h1>XSS Demonstration</h1>
+        <p>Enter HTML/JS payloads to see effects (for training only).</p>
+        <apex:inputText value="{!userInput}" styleClass="slds-input" />
+        <apex:commandButton value="Echo" action="{!echo}" styleClass="slds-button slds-button_neutral"/>
+    </apex:form>
+    <hr/>
+    <h2>Raw (VULNERABLE):</h2>
+    <!-- Vulnerable: escape="false" allows script execution -->
+    <div><apex:outputText value="{!userInput}" escape="false"/></div>
+
+    <h2>Escaped (SAFE):</h2>
+    <div><apex:outputText value="{!userInput}" escape="true"/></div>
+</apex:page>

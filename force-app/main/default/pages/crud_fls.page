@@ -1,0 +1,5 @@
+
+<apex:page title="CRUD/FLS Lesson">
+    <h1>Missing CRUD/FLS Checks</h1>
+    <p>Try calling the Apex method <code>Lesson_CRUDFLS.updateEmail</code> from the console with a user lacking edit rights.</p>
+</apex:page>

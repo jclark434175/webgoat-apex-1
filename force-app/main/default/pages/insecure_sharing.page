@@ -1,0 +1,10 @@
+<apex:page controller="Lesson_InsecureSharingController" title="Insecure Sharing">
+    <h1>Insecure Sharing Lesson</h1>
+    <p>This page uses a class running <b>without sharing</b>, potentially exposing Accounts.</p>
+    <apex:pageBlock title="Accounts (potential data leakage)">
+        <apex:pageBlockTable value="{!accounts}" var="a">
+            <apex:column value="{!a.Name}"/>
+            <apex:column value="{!a.AnnualRevenue}"/>
+        </apex:pageBlockTable>
+    </apex:pageBlock>
+</apex:page>
