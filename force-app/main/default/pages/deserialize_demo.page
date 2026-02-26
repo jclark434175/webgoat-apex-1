@@ -1,5 +1,5 @@
 
-<apex:page title="Deserialization Lesson">
+<apex:page cspHeader="true" title="Deserialization Lesson">
     <h1>Insecure Deserialization</h1>
     <p>Call <code>Lesson_Deserialization.runDeser</code> with a JSON payload like:</p>
     <pre>
